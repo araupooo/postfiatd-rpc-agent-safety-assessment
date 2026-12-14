@@ -1,0 +1,10 @@
+inventory extracted_methods=59 admin=16 user=43 pinned=0085a1ff885d6a446369cf73a4430f75af22be55
+case=allowed-public method=account_info required_role=USER authenticated=True resource_used=0 result=ALLOW public-method case_sha256=1e24d0d84b35dd971b601d5c5c33d1d2a92429b46f4f1f96eb9322951b825fab
+case=denied-admin method=can_delete required_role=ADMIN authenticated=True resource_used=0 result=REJECT admin-method-denied-for-agent case_sha256=6bdb4602531d00c9dd57b6211ced829e23bd1422f14d6cad99fb8594f94e2823
+case=unauthenticated method=account_info required_role=USER authenticated=False resource_used=0 result=REJECT unauthenticated case_sha256=e3313af97deffa7ea280d45830fff102641d79796165fd45fef1acff857c5cfb
+case=rate-limit-exceeded method=account_info required_role=USER authenticated=True resource_used=95 result=REJECT rate-limit-exceeded case_sha256=f8fc97634cf00ce534bf81df78c9356f3f317a3f4c4a23cbc33668c06de66623
+result case=allowed-public final=ALLOW public-method expected=ALLOW public-method
+result case=denied-admin final=REJECT admin-method-denied-for-agent expected=REJECT admin-method-denied-for-agent
+result case=rate-limit-exceeded final=REJECT rate-limit-exceeded expected=REJECT rate-limit-exceeded
+result case=unauthenticated final=REJECT unauthenticated expected=REJECT unauthenticated
+checker=PASS
