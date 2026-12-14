@@ -1,0 +1,304 @@
+{
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "source": "src/xrpld/rpc/detail/Handler.cpp",
+  "extracted_methods": 59,
+  "admin_methods": 16,
+  "user_methods": 43,
+  "methods": [
+    {
+      "method": "account_info",
+      "role": "USER",
+      "line": 86
+    },
+    {
+      "method": "account_lines",
+      "role": "USER",
+      "line": 91
+    },
+    {
+      "method": "account_channels",
+      "role": "USER",
+      "line": 92
+    },
+    {
+      "method": "account_nfts",
+      "role": "USER",
+      "line": 93
+    },
+    {
+      "method": "account_objects",
+      "role": "USER",
+      "line": 94
+    },
+    {
+      "method": "account_offers",
+      "role": "USER",
+      "line": 95
+    },
+    {
+      "method": "account_tx",
+      "role": "USER",
+      "line": 96
+    },
+    {
+      "method": "amm_info",
+      "role": "USER",
+      "line": 97
+    },
+    {
+      "method": "blacklist",
+      "role": "ADMIN",
+      "line": 98
+    },
+    {
+      "method": "book_changes",
+      "role": "USER",
+      "line": 99
+    },
+    {
+      "method": "book_offers",
+      "role": "USER",
+      "line": 100
+    },
+    {
+      "method": "can_delete",
+      "role": "ADMIN",
+      "line": 101
+    },
+    {
+      "method": "channel_authorize",
+      "role": "USER",
+      "line": 102
+    },
+    {
+      "method": "channel_verify",
+      "role": "USER",
+      "line": 103
+    },
+    {
+      "method": "connect",
+      "role": "ADMIN",
+      "line": 104
+    },
+    {
+      "method": "consensus_info",
+      "role": "ADMIN",
+      "line": 105
+    },
+    {
+      "method": "exclusion_info",
+      "role": "USER",
+      "line": 110
+    },
+    {
+      "method": "feature",
+      "role": "USER",
+      "line": 111
+    },
+    {
+      "method": "fee",
+      "role": "USER",
+      "line": 112
+    },
+    {
+      "method": "fetch_info",
+      "role": "ADMIN",
+      "line": 113
+    },
+    {
+      "method": "gateway_balances",
+      "role": "USER",
+      "line": 114
+    },
+    {
+      "method": "get_counts",
+      "role": "ADMIN",
+      "line": 115
+    },
+    {
+      "method": "ledger_closed",
+      "role": "USER",
+      "line": 128
+    },
+    {
+      "method": "ledger_data",
+      "role": "USER",
+      "line": 133
+    },
+    {
+      "method": "ledger_entry",
+      "role": "USER",
+      "line": 134
+    },
+    {
+      "method": "ledger_header",
+      "role": "USER",
+      "line": 135
+    },
+    {
+      "method": "ledger_request",
+      "role": "ADMIN",
+      "line": 136
+    },
+    {
+      "method": "log_level",
+      "role": "ADMIN",
+      "line": 137
+    },
+    {
+      "method": "logrotate",
+      "role": "ADMIN",
+      "line": 138
+    },
+    {
+      "method": "manifest",
+      "role": "USER",
+      "line": 139
+    },
+    {
+      "method": "nft_buy_offers",
+      "role": "USER",
+      "line": 140
+    },
+    {
+      "method": "nft_sell_offers",
+      "role": "USER",
+      "line": 141
+    },
+    {
+      "method": "noripple_check",
+      "role": "USER",
+      "line": 142
+    },
+    {
+      "method": "owner_info",
+      "role": "USER",
+      "line": 143
+    },
+    {
+      "method": "peers",
+      "role": "ADMIN",
+      "line": 144
+    },
+    {
+      "method": "path_find",
+      "role": "USER",
+      "line": 145
+    },
+    {
+      "method": "ping",
+      "role": "USER",
+      "line": 146
+    },
+    {
+      "method": "print",
+      "role": "ADMIN",
+      "line": 147
+    },
+    {
+      "method": "random",
+      "role": "USER",
+      "line": 150
+    },
+    {
+      "method": "ripple_path_find",
+      "role": "USER",
+      "line": 163
+    },
+    {
+      "method": "server_info",
+      "role": "USER",
+      "line": 168
+    },
+    {
+      "method": "server_state",
+      "role": "USER",
+      "line": 169
+    },
+    {
+      "method": "sign",
+      "role": "USER",
+      "line": 170
+    },
+    {
+      "method": "sign_for",
+      "role": "USER",
+      "line": 171
+    },
+    {
+      "method": "simulate",
+      "role": "USER",
+      "line": 172
+    },
+    {
+      "method": "stop",
+      "role": "ADMIN",
+      "line": 173
+    },
+    {
+      "method": "submit",
+      "role": "USER",
+      "line": 174
+    },
+    {
+      "method": "transaction_entry",
+      "role": "USER",
+      "line": 179
+    },
+    {
+      "method": "tx",
+      "role": "USER",
+      "line": 180
+    },
+    {
+      "method": "tx_history",
+      "role": "USER",
+      "line": 181
+    },
+    {
+      "method": "tx_reduce_relay",
+      "role": "USER",
+      "line": 182
+    },
+    {
+      "method": "unl_list",
+      "role": "ADMIN",
+      "line": 183
+    },
+    {
+      "method": "validators",
+      "role": "ADMIN",
+      "line": 188
+    },
+    {
+      "method": "validator_info",
+      "role": "ADMIN",
+      "line": 193
+    },
+    {
+      "method": "validator_votes",
+      "role": "USER",
+      "line": 194
+    },
+    {
+      "method": "vault_info",
+      "role": "USER",
+      "line": 195
+    },
+    {
+      "method": "wallet_propose",
+      "role": "ADMIN",
+      "line": 196
+    },
+    {
+      "method": "subscribe",
+      "role": "USER",
+      "line": 198
+    },
+    {
+      "method": "unsubscribe",
+      "role": "USER",
+      "line": 199
+    }
+  ]
+}
